@@ -65,3 +65,11 @@ Run it in a clean checkout. The destination must be new. The command copies the 
 In Plesk, back up the current deployment, then serve the prepared directory and enable HTTPS redirection. Apache needs mod_headers and permission to read the `.htaccess`. If nginx serves static files directly, set the same headers there. After deploying, check the home page, the icons, the Video Mode preview, a missing nested URL and the response headers. Keep the previous release for rollback.
 
 The Content Security Policy allows same-origin scripts, styles and images only. A page with an inline style, an inline script or a third-party file will break under it.
+
+### Check the live host
+
+Run `python3 scripts/check-host.py` before and after deployment. It checks the homepage and a missing nested page, including the HTTP status, the GameDrawer error title and the six headers in `deploy/gamedrawer-https.conf`.
+
+If nginx serves static files, back up the active Plesk configuration. Review the [nginx header rules](https://nginx.org/en/docs/http/ngx_http_headers_module.html) and [error page rules](https://nginx.org/en/docs/http/ngx_http_core_module.html#error_page). Apply the snippet to the GameDrawer HTTPS server only. Replace any existing 404 mapping and check for location overrides. Use one source for each header. For Apache, use the supplied .htaccess instead.
+
+Confirm HTTPS and certificate renewal before enabling long-lived HSTS. Test the server configuration before reloading it. Recheck both URLs and the playable preview. Restore the previous configuration if checks fail. Keep HTTPS available because browsers can retain HSTS.
