@@ -149,7 +149,7 @@
     const apply = () => {
       phone.dataset.position = button.dataset.zone;
       zones.forEach(zone => zone.setAttribute('aria-pressed', String(zone === button)));
-      get('surface').textContent = 'Video location: ' + button.dataset.label;
+      get('surface').textContent = button.getAttribute('aria-label');
     };
     if (document.startViewTransition && !reduce.matches) document.startViewTransition(apply); else apply();
   }

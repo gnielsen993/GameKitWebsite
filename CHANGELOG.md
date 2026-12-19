@@ -1,3 +1,20 @@
+# Between stops - 2026-12-19
+
+- Try a row of Math Crossword on the train platform. Pick a number to check it and reset to play again.
+- Follow the Drawer, puzzle and stats tour. On small screens, choose a step above the phone.
+- Compare Classic, Moody and Sweet in FreeCell. Swipe or pick a theme by name. Open the center screen for a closer look.
+
+# Coffee break - 2026-12-19
+
+- Finish a coffee cup Nonogram on the homepage. Clear a square, reset the puzzle or open a real Nonogram screenshot.
+- See the game list and screenshots before the Video Mode demo.
+
+# A closer look at Video Mode - 2026-12-19
+
+- Jump from the homepage to a playable Minesweeper board. On phones, pick a video position above the board and see the controls move.
+- Keep the App Store badge and navigation in reach while scrolling. On phones, Menu opens the page links.
+- Compare three FreeCell themes beside the controls. Without scripts, direct links open the other two screenshots.
+
 # Black redesign and Video Mode preview - 2026-11-21
 
 - Rebuilt the site in deep black, warm white and stone, matching the Stack website. The home page opens on a black masthead with the Drawer screen, and dark mode is now pure black.
