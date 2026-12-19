@@ -1,3 +1,29 @@
+// Leave the navigation in normal flow until the disclosure is ready.
+(() => {
+  const header = document.querySelector('.site-header');
+  const toggle = header.querySelector('.menu-toggle');
+  const mobile = matchMedia('(max-width: 920px)');
+  const close = () => toggle.setAttribute('aria-expanded', 'false');
+
+  toggle.addEventListener('click', () => {
+    toggle.setAttribute('aria-expanded', String(toggle.getAttribute('aria-expanded') !== 'true'));
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+      close();
+      toggle.focus();
+    }
+  });
+  document.addEventListener('click', event => {
+    if (!toggle.contains(event.target)) close();
+  });
+  document.addEventListener('focusin', event => {
+    if (!header.contains(event.target)) close();
+  });
+  mobile.addEventListener('change', close);
+  toggle.hidden = false;
+})();
+
 // Preview real app screens without recoloring or reconstructing their interface.
 (() => {
   const themes = {
@@ -7,6 +33,7 @@
   };
   const image = document.getElementById('theme-preview');
   if (!image) return;
+  document.querySelector('.theme-options').hidden = false;
   document.querySelectorAll('[data-theme]').forEach(button => {
     button.addEventListener('click', () => {
       const choice = themes[button.dataset.theme];

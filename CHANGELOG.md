@@ -1,3 +1,9 @@
+# A closer look at Video Mode - 2026-12-19
+
+- Jump from the homepage to a playable Minesweeper board. On phones, pick a video position above the board and see the controls move.
+- Keep the App Store badge and navigation in reach while scrolling. On phones, Menu opens the page links.
+- Compare three FreeCell themes beside the controls. Without scripts, direct links open the other two screenshots.
+
 # Black redesign and Video Mode preview - 2026-11-21
 
 - Rebuilt the site in deep black, warm white and stone, matching the Stack website. The home page opens on a black masthead with the Drawer screen, and dark mode is now pure black.

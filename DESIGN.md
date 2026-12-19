@@ -74,7 +74,7 @@ A centered container caps at 1160px with 24px side padding. The homepage order i
 
 Document pages (`.doc`) use a 790px reading width.
 
-Breakpoints: 920px wraps the header. 740px stacks the hero and the preview. 600px makes every story one column, with copy before its proof, and tightens section spacing to 64px.
+At 920px the header switches to a Menu button. 740px stacks the hero and the preview. 600px makes every story one column, with copy before its proof, and tightens section spacing to 64px.
 
 ## Shapes and depth
 
@@ -86,7 +86,7 @@ The one texture is the board grid behind the hero phone and the preview phone: t
 
 - **App Store badge:** every download action uses Apple's black badge, unchanged. Standard buttons are for internal pages only.
 - **Buttons:** `.button.primary` pairs accent and on-accent. `.button.secondary` has a line border. 48px minimum height. On a black panel the button uses panel-text on panel.
-- **Navigation:** four text links and the badge. The current page gets a 2px teal underline. Mobile links wrap into a row below the brand.
+- **Navigation:** four text links and the badge. The current page gets a 2px teal underline. The header stays in view. On phones, Menu opens a row of links. Without scripts the links stay visible.
 - **Focus:** a 3px outline in the focus token, offset 5px. The skip link appears on focus.
 - **Screenshot details:** `.detail-window` crops a real screenshot with `aspect-ratio` and `translateY` only. Each links to the full image and opens it in the viewer.
 - **Screenshot viewer:** a native `dialog` with a sticky Close control. Escape closes it and focus returns to the link that opened it. Links work as plain image links without JavaScript.
@@ -96,12 +96,12 @@ The one texture is the board grid behind the hero phone and the preview phone: t
 
 ## Video Mode preview
 
-`assets/video-mode.js` runs a playable 9 by 9 Minesweeper board inside a phone drawn with the app's Classic colors. Six buttons set `data-position` on `.vm-phone`. Each position has one `grid-template-areas` rule in the stylesheet that puts the controls opposite the video, following the app's Video Mode rules (GameKit `DESIGN.md` section 7).
+`assets/video-mode.js` runs a playable 9 by 9 Minesweeper board inside a phone drawn with the app's Classic colors. Six buttons above the phone on small screens and beside it on desktop set `data-position` on `.vm-phone`. Each position has one `grid-template-areas` rule in the stylesheet that puts the controls opposite the video, following the app's Video Mode rules (GameKit `DESIGN.md` section 7).
 
 Rules for this component:
 
 - It is a preview, and the caption says so. Link to the real app screenshot beside it.
-- The section is hidden until the script runs. Without JavaScript the real screenshot shows in its place.
+- The interactive console is hidden until the script runs. Without JavaScript the real screenshot shows in its place.
 - Keep it honest to the app: six positions with the app's names, first reveal is safe, Reveal and Flag match the app's pill.
 - The board is a `role="grid"` with one tab stop. Arrow keys move, Space or Enter acts, F flags. Results go to a `role="status"` line.
 - The layout change uses the View Transitions API when available. It is skipped under reduced motion.
