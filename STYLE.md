@@ -6,8 +6,8 @@ Goal: prose that reads like a person typed it. Short sentences. Plain words. Say
 
 ## Punctuation
 
-- No em dashes (`—`, U+2014). No `&mdash;`, `&#8212;`, `&#x2014;`. Substitute: hyphen with surrounding spaces ` - `, comma, colon, period, or rephrase.
-- No en dashes (`–`, U+2013) in user-visible copy.
+- No em dashes (U+2014), including named and numeric HTML entities. Substitute: hyphen with surrounding spaces ` - `, comma, colon, period, or rephrase.
+- No en dashes (U+2013) in user-visible copy.
 - No excessive exclamation marks. One per page max, and only when it earns it.
 - No ellipsis for dramatic effect.
 
@@ -59,12 +59,12 @@ delve, leverage, robust, seamless, transformative, comprehensive, cutting-edge, 
 Run before commit. Output must be empty.
 
 ```sh
-LC_ALL=C grep -niE "\b(delve|leverage|robust|seamless|transformative|comprehensive|cutting-edge|pivotal|tapestry|paradigm|synergy|meticulous|nuanced|multifaceted|holistic|groundbreaking|innovative|streamline|optimize|facilitate|endeavor|spearhead|bolster|foster|cultivate|harness|underscore|emphasize|navigate|embark|unlock|unveil|elevate|unleash|revolutionize|realm|landscape|beacon|cornerstone|linchpin|catalyst|game-changer|bustling|vibrant|daunting|paramount|crucial|vital|essential|keen|intricate|interplay|labyrinth|enigma|gossamer|indelible|nestled|arguably|undeniably|fundamentally|remarkably|importantly|notably|essentially|subsequently|furthermore|moreover|consequently|whispering|reverberate|testament|remnant|ever-evolving|masterfully|thoughtfully|strategically|proactively)\b" \
+LC_ALL=C grep -rniE "\b(delve|leverage|robust|seamless|transformative|comprehensive|cutting-edge|pivotal|tapestry|paradigm|synergy|meticulous|nuanced|multifaceted|holistic|groundbreaking|innovative|streamline|optimize|facilitate|endeavor|spearhead|bolster|foster|cultivate|harness|underscore|emphasize|navigate|embark|unlock|unveil|elevate|unleash|revolutionize|realm|landscape|beacon|cornerstone|linchpin|catalyst|game-changer|bustling|vibrant|daunting|paramount|crucial|vital|essential|keen|intricate|interplay|labyrinth|enigma|gossamer|indelible|nestled|arguably|undeniably|fundamentally|remarkably|importantly|notably|essentially|subsequently|furthermore|moreover|consequently|whispering|reverberate|testament|remnant|ever-evolving|masterfully|thoughtfully|strategically|proactively)\b" \
   --include="*.html" --include="*.md" --include="*.txt" --include="*.css" --include="*.js" --include="*.json" \
   --exclude-dir=.git --exclude-dir=node_modules --exclude-dir=originals \
   --exclude=STYLE.md --exclude=CLAUDE.md --exclude=AGENTS.md .
 
-LC_ALL=C grep -rE "$(printf '\xe2\x80\x94')|&mdash;|&#8212;|&#x2014;" . \
+LC_ALL=C grep -rE "$(printf '\xe2\x80\x94')|[&]mdash;|[&]#8212;|[&]#x2014;" . \
   --exclude-dir=.git --exclude-dir=originals \
   --exclude=STYLE.md --exclude=CLAUDE.md --exclude=AGENTS.md
 ```
