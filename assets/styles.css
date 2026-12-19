@@ -18,7 +18,7 @@
   --teal: #14b8a6;
   --teal-deep: #0f766e;
   --focus: var(--teal-deep);
-  /* The app's Classic look, used only inside the Video Mode preview. */
+  /* The app's Classic look, used inside playable previews. */
   --app-bg: #f4efe6;
   --app-chip: #fffdf5;
   --app-line: #d9d3c7;
@@ -122,13 +122,61 @@ h3 { font-size: 1.45rem; letter-spacing: -.02em; }
 .home .site-header::before { bottom: -1px; }
 .home .site-header a { color: var(--panel-text); }
 .hero { display: grid; grid-template-columns: 1.15fr 1fr; align-items: center; gap: var(--space-xl); padding-block: var(--space-xxl); border-top: 1px solid var(--panel-line); }
-.hero-copy h1 { font-size: clamp(2.2rem, 4.9vw, 3.65rem); line-height: 1.06; letter-spacing: -.035em; }
+.hero-copy h1 { font-size: clamp(2.2rem, 6.45vw, 4.9rem); line-height: 1; letter-spacing: -.045em; font-weight: 750; }
 .hero-copy h1 span, .hero-copy p { color: var(--panel-muted); }
 .hero-copy p { max-width: 29rem; }
 .hero-copy .app-store-link { width: 156px; }
 .hero-copy .text-link { color: var(--panel-text); }
 .hero-copy .fine { margin-bottom: 0; }
 .hero-proof { min-width: 0; }
+/* Coffee break. The picture uses the app's Classic Nonogram palette. */
+.coffee { justify-self: center; width: min(100%, 420px); text-align: center; }
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(var(--panel-line) 1px, transparent 1px) center / var(--space-xl) var(--space-xl),
+    linear-gradient(90deg, var(--panel-line) 1px, transparent 1px) center / var(--space-xl) var(--space-xl);
+  mask-image: radial-gradient(ellipse 34% 55% at 68% 50%, var(--panel) 30%, transparent 100%);
+}
+.coffee-heading { display: flex; text-align: left; justify-content: space-between; align-items: center; margin-bottom: var(--space-s); }
+.coffee-heading strong { font-size: 1.25rem; letter-spacing: -.03em; }
+.coffee-reset { color: var(--panel-muted); font-size: .9rem; background: none; border: none; min-height: 44px; cursor: pointer; padding: 0 var(--space-s); }
+.coffee-reset:hover, .coffee a:hover { color: var(--panel-text); }
+.coffee-grid {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  grid-template-rows: 1.65fr repeat(9, 1fr);
+  aspect-ratio: 10 / 11;
+  padding: var(--space-s) var(--space-m) var(--space-m) 0;
+  border-radius: var(--radius);
+  background: var(--app-bg);
+  color: var(--app-ink);
+  font-size: clamp(.75rem, 1.2vw, .95rem);
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.05;
+}
+.coffee-grid > * { display: grid; place-items: center; }
+.coffee-grid .column { align-self: end; white-space: pre-line; padding-bottom: var(--space-xs); }
+.coffee-grid :is(.mark, .ink, button) { box-shadow: inset 0 0 0 .5px var(--app-cell-line); }
+.coffee-grid .mark { color: var(--app-cell-line); font-weight: 400; }
+.coffee-grid button { padding: 0; background: var(--app-open); border: 2px solid var(--app-ink); cursor: pointer; color: var(--app-ink); }
+.coffee-grid button:focus-visible { outline-color: var(--teal-deep); outline-offset: 1px; z-index: 1; }
+.coffee-grid button[aria-pressed="false"]::after { content: "+"; }
+.coffee-grid .ink, .coffee-grid button[aria-pressed="true"] { background: var(--app-accent); }
+.coffee-grid.solved button { border-color: transparent; }
+.coffee-grid.solved button[aria-pressed="false"] { background: transparent; color: var(--app-muted); }
+.coffee-grid.solved button[aria-pressed="false"]::after { content: "×"; }
+.coffee p { margin: 0; color: var(--panel-muted); font-size: .9rem; }
+.coffee a { display: inline-block; padding-block: var(--space-s); color: var(--panel-muted); font-size: .9rem; }
+@media (prefers-reduced-motion: no-preference) {
+  .coffee-grid.solved .ink:nth-child(-n+40) { animation: steam 1.1s ease-out 2; }
+  @keyframes steam { 50% { transform: translateY(-15%); opacity: .5; } }
+}
+
 /* A game board grid behind the phone. */
 .drawer-stage {
   display: grid;
@@ -251,7 +299,7 @@ details p { margin: var(--space-m) 0 0; color: var(--muted); }
 body.viewer-open { overflow: hidden; }
 
 /* Interactive Video Mode preview */
-.video-mode { padding: var(--space-section) 0 var(--space-xxl); border-bottom: 1px solid var(--line); }
+.video-mode { padding: var(--space-xl) 0 var(--space-xxl); border-bottom: 1px solid var(--line); }
 .preview-intro { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-l); }
 .preview-intro p { max-width: 28rem; color: var(--muted); }
 .video-fallback { max-width: 360px; margin: 0 auto; }
@@ -375,8 +423,8 @@ body.viewer-open { overflow: hidden; }
   .vm-rack { padding: var(--space-l); }
 }
 @media (max-width: 740px) {
-  .hero { grid-template-columns: 1fr; gap: var(--space-l); padding-block: var(--space-xl); }
-  .hero-copy h1 { font-size: clamp(1.8rem, 8.9vw, 3.65rem); }
+  .hero { grid-template-columns: 1fr; gap: var(--space-l); padding-block: var(--space-l); }
+  .hero-copy h1 { font-size: clamp(1.8rem, 12vw, 3.65rem); margin-bottom: var(--space-m); }
   .drawer-stage { height: 320px; padding-top: var(--space-m); }
   .drawer-device { width: min(74%, 230px); }
   .preview-intro { display: block; }
@@ -397,9 +445,9 @@ body.viewer-open { overflow: hidden; }
   .preview-console { overflow: clip; }
   .vm-phone button { scroll-margin-top: 100px; }
   .vm-zones button:focus-visible { outline-offset: -3px; outline-color: var(--panel-text); }
-  .hero-copy .actions { margin-block: var(--space-m) var(--space-s); }
-  .hero-copy .app-store-link { display: none; }
-  .hero-copy .lead { margin: 0; }
+  .hero-copy .lead { margin: 0; font-size: 1rem; }
+  .hero-copy .fine, .hero-copy .actions { display: none; }
+  .hero::after { content: none; }
   .theme-explorer { grid-template-columns: 1fr; gap: var(--space-m); }
   .theme-explorer h2, .theme-explorer p { margin-bottom: var(--space-m); }
   .theme-options { max-width: none; }

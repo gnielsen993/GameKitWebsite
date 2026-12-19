@@ -1,3 +1,8 @@
+# Coffee break - 2026-12-19
+
+- Finish a coffee cup Nonogram on the homepage. Clear a square, reset the puzzle or open a real Nonogram screenshot.
+- See the game list and screenshots before the Video Mode demo.
+
 # A closer look at Video Mode - 2026-12-19
 
 - Jump from the homepage to a playable Minesweeper board. On phones, pick a video position above the board and see the controls move.

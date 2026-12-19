@@ -44,9 +44,9 @@ This is the style guide for gamedrawer.lauterstar.com. It shares its system with
 
 ## Overview
 
-Black, stone and warm white. System type. Unchanged native app screenshots. The site leads with what the player gets, then shows the app as proof. The app's own colors appear only inside screenshots and the Video Mode preview, so the cream and felt screens stand out against the black.
+Black, stone and warm white. System type. Unchanged native app screenshots. The site leads with what the player gets, then shows the app as proof. The app's own colors appear only inside screenshots and the playable previews, so the cream and felt screens stand out against the black.
 
-The site is static HTML, one stylesheet and three small scripts. No framework, no build step, no downloaded fonts.
+The site is static HTML, one stylesheet and four small scripts. No framework, no build step, no downloaded fonts.
 
 ## Colors
 
@@ -56,7 +56,7 @@ The frontmatter lists the semantic palette from `assets/styles.css`. Every color
 - Light appearance uses warm white for reading. Dark appearance uses pure black, not charcoal.
 - Black panels (`.preview-console`, `.plain-play`) stay black in both appearances and carry their own text colors.
 - Teal marks keyboard focus and the current page, nothing else on the site chrome. Use the deep teal on light surfaces and the bright teal on black. The one other use is the selected video location in the preview.
-- The `--app-*` tokens hold the app's Classic look. Use them only inside `.vm-phone`.
+- The `--app-*` tokens hold the app's Classic look. Use them only inside `.vm-phone` and `.coffee-grid`.
 
 The site follows `prefers-color-scheme`. There is no manual switch.
 
@@ -70,7 +70,7 @@ Homepage headings are two short lines with a manual break. No uppercase mono eye
 
 ## Layout
 
-A centered container caps at 1160px with 24px side padding. The homepage order is: masthead, Video Mode preview, games, screenshot strip, stats, the black panel, themes, questions, closing panel. Sections alternate which side holds the proof so the page does not read as a grid of cards.
+A centered container caps at 1160px with 24px side padding. The homepage order is: masthead with a coffee cup Nonogram, games, screenshot strip, Video Mode preview, stats, the black panel, themes, questions, closing panel. Sections alternate which side holds the proof so the page does not read as a grid of cards.
 
 Document pages (`.doc`) use a 790px reading width.
 
@@ -80,7 +80,7 @@ At 920px the header switches to a Menu button. 740px stacks the hero and the pre
 
 Buttons and grouped surfaces share the 16px radius. Phone screenshots use the 32px phone radius, 28px on phones. Depth comes from tone, thin lines and whitespace. No shadows on cards, no glass, no gradients on text.
 
-The one texture is the board grid behind the hero phone and the preview phone: two 1px line gradients on black, faded with a radial gradient.
+The one texture is the board grid behind the coffee cup or fallback phone and the preview phone: two 1px line gradients on black, faded with a radial gradient.
 
 ## Components
 
@@ -92,7 +92,11 @@ The one texture is the board grid behind the hero phone and the preview phone: t
 - **Screenshot viewer:** a native `dialog` with a sticky Close control. Escape closes it and focus returns to the link that opened it. Links work as plain image links without JavaScript.
 - **Theme preview:** buttons swap between real FreeCell screenshots and update `aria-pressed`, the alt text and the description. They never restyle the website.
 - **Questions:** native `details` and `summary`.
-- **Motion:** smooth anchor scrolling, the video progress bar and the preview layout transition. All three stop under reduced motion.
+- **Motion:** smooth anchor scrolling, the video progress bar and the preview layout transition. The cup also gives off steam twice when solved. All stop under reduced motion.
+
+## Coffee break
+
+The opening uses a heavier system heading at weight 750. The player fills three squares in a sample Nonogram. Keep the prompt and Reset above the picture and the link to a real app screen below. Without scripts the Drawer screenshot takes its place.
 
 ## Video Mode preview
 

@@ -27,12 +27,12 @@ Open http://127.0.0.1:8123/.
 
 All styling lives in `assets/styles.css`. Colors and repeated sizes are CSS variables.
 
-`assets/app.js` runs the theme preview and the screenshot viewer. `assets/video-mode.js` runs the Video Mode preview on the home page.
+`assets/coffee.js` runs the homepage Nonogram. `assets/app.js` runs the theme preview and the screenshot viewer. `assets/video-mode.js` runs the Video Mode preview on the home page.
 
 ## Checks before a commit
 
 1. Open each changed page in light and dark, at 375px and at desktop width.
-2. Try the Video Mode preview in all six positions, play a board to a win or loss, and use it with the keyboard.
+2. Fill columns 3, 4 and 5 of the coffee cup, clear a square and reset. Try the Video Mode preview in all six positions, play a board to a win or loss, and use it with the keyboard.
 3. Open and close a screenshot, switch themes and open a question.
 4. Run the em dash check from `CLAUDE.md` and the two checks in `STYLE.md`. All must print nothing.
 5. Keep page descriptions, visible copy, JSON-LD, `llms.txt` and `updates.html` consistent.
