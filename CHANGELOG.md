@@ -1,3 +1,9 @@
+# Between stops - 2026-12-19
+
+- Try a row of Math Crossword on the train platform. Pick a number to check it and reset to play again.
+- Follow the Drawer, puzzle and stats tour. On small screens, choose a step above the phone.
+- Compare Classic, Moody and Sweet in FreeCell. Swipe or pick a theme by name. Open the center screen for a closer look.
+
 # Coffee break - 2026-12-19
 
 - Finish a coffee cup Nonogram on the homepage. Clear a square, reset the puzzle or open a real Nonogram screenshot.

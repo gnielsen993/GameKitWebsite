@@ -24,28 +24,6 @@
   toggle.hidden = false;
 })();
 
-// Preview real app screens without recoloring or reconstructing their interface.
-(() => {
-  const themes = {
-    classic: { file: 'theme-freecell-classic-green', name: 'Classic', description: 'Classic: green felt and cream. The look GameDrawer opens with.' },
-    moody: { file: 'theme-freecell-dark', name: 'Moody', description: 'Moody: a dark table for late games.' },
-    sweet: { file: 'theme-freecell-sweet-pink', name: 'Sweet', description: 'Sweet: pink, soft and a little louder.' }
-  };
-  const image = document.getElementById('theme-preview');
-  if (!image) return;
-  document.querySelector('.theme-options').hidden = false;
-  document.querySelectorAll('[data-theme]').forEach(button => {
-    button.addEventListener('click', () => {
-      const choice = themes[button.dataset.theme];
-      if (!choice) return;
-      image.src = `assets/images/screenshots/${choice.file}.jpg`;
-      image.alt = `FreeCell in a ${choice.name} theme`;
-      document.getElementById('theme-description').textContent = choice.description;
-      document.querySelectorAll('[data-theme]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-    });
-  });
-})();
-
 // Keep direct image links as a no-JavaScript fallback.
 (() => {
   const viewer = document.querySelector('.screen-viewer');
@@ -53,7 +31,7 @@
   let trigger;
   document.querySelectorAll('[data-screen]').forEach(link => {
     link.addEventListener('click', event => {
-      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       trigger = link;
       const image = viewer.querySelector('.viewer-image');
