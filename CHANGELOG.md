@@ -1,3 +1,8 @@
+# Your move - 2026-12-19
+
+- Pick a number and watch it fill the amber tile in Math Crossword. Reset to try again.
+- Find the App Store badge in the header and Apple credits in Terms.
+
 # Between stops - 2026-12-19
 
 - Try a row of Math Crossword on the train platform. Pick a number to check it and reset to play again.

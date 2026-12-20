@@ -6,6 +6,7 @@
   function answer(value) {
     const correct = value === '6';
     equation.querySelector('span').textContent = value || '?';
+    document.querySelector('.missing').textContent = value || '?';
     equation.setAttribute('aria-label', 'Seven plus ' + (value || 'what') + ' equals thirteen?');
     sample.querySelector('[role="status"]').textContent = !value ? 'Fill the blank.' :
       correct ? 'Correct. 7 + 6 = 13.' : 'That makes ' + (7 + Number(value)) + '. Try again.';

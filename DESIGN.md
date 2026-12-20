@@ -50,7 +50,7 @@ This is the style guide for gamedrawer.lauterstar.com. It shares its system with
 
 ## Overview
 
-The homepage follows a train ride. A monochrome station photograph sets the scene. The player tries a real Math Crossword clue and sees it again in the tour. Native screenshots stay unchanged.
+The homepage opens on a Math Crossword board drawn with CSS. The player tries a real Math Crossword clue and sees it again in the tour. Native screenshots stay unchanged.
 
 Static HTML, one stylesheet and five small scripts. No framework, build step or downloaded fonts.
 
@@ -72,7 +72,7 @@ Homepage display type uses Avenir Next Condensed with Arial Narrow, Impact and t
 
 ## Layout
 
-Keep the 1160px container and 24px gutters. The platform photo spans the viewport. Follow it with the tour, screenshot strip, Video Mode, theme studio, questions and download. Documents keep the 790px reading width.
+Keep the 1160px container and 24px gutters. The amber tile shows the selected number. Follow it with the tour, screenshot strip, Video Mode, theme studio, questions and download. Documents keep the 790px reading width.
 
 The menu folds at 920px. At 800px the opening stacks. Short or narrow screens use direct tour controls. Video Mode stacks at 740px.
 
@@ -84,7 +84,7 @@ The Video Mode grid fades into black. The theme studio stacks the three phones w
 
 ## Components
 
-- **App Store badge:** every download action uses Apple's black badge, unchanged. Standard buttons are for internal pages only.
+- **App Store badge:** use one unchanged black badge in the header. Use text links elsewhere. Standard buttons are for internal pages only.
 - **Buttons:** `.button.primary` pairs accent and on-accent. `.button.secondary` has a line border. 48px minimum height. On a black panel the button uses panel-text on panel.
 - **Navigation:** five text links and the badge. The current page gets a 2px teal underline. The header stays in view. On phones, Menu opens a row of links. Without scripts the links stay visible.
 - **Focus:** a 3px outline in the focus token, offset 5px. The skip link appears on focus.
@@ -94,9 +94,9 @@ The Video Mode grid fades into black. The theme studio stacks the three phones w
 - **Questions** use native details and summary.
 - **Motion** stops under reduced motion, including the theme rotation and anchor scrolling.
 
-## Between stops
+## Math Crossword
 
-Keep the phone visible in both crops. Credit [Lei Hwang](https://unsplash.com/photos/person-looking-at-phone-on-subway-platform-Z72auTXi2Qw) for platform.jpg, served locally under the [Unsplash License](https://unsplash.com/license). The photograph does not show GameDrawer.
+Keep the crossing at 13 visible. The decorative board repeats the playable row. Only the controls accept input.
 
 The equation comes from the Math Crossword screenshot. Without scripts the opening links to the screenshot, each tour step has its own image and the three theme links open full images.
 
