@@ -1,10 +1,10 @@
 # Public image review, 2026-12-19
 
-The release list is [scripts/public-images.sha256](scripts/public-images.sha256). It covers 19 files including the site icon. A matching digest identifies the reviewed bytes. It cannot establish ownership.
+The release list is [scripts/public-images.sha256](scripts/public-images.sha256). It covers 20 files including the site icon. A matching digest identifies the reviewed bytes. It cannot establish ownership.
 
 | Use | Source and scope |
 | --- | --- |
-| Opening puzzle | Original HTML and CSS tile shapes, system type and the Math Crossword equation from GameDrawer. No imported artwork, photo or font. |
+| Opening illustration | Original vector drawing in `assets/images/drawer.svg`. The archived GameDrawer drawer explosion concept inspired the arrangement. The artwork uses its own paths, shapes and system type. It embeds no image or font files. |
 | App icon and four smaller icons | The press PNG matches the sibling GameKit project's `gamekit/gamekit/Assets.xcassets/AppIcon.appiconset/icon-light.png` byte for byte. The brand, touch and browser icons depict the same artwork. Press permission covers the GameDrawer icon for coverage. |
 | 13 screenshots | Compared resized simulator captures to the JPEGs. The two 1.6 images correspond to `GameKit/Marketing/AppStore-1.6/raw/iphone/home-classic.png` and `math-crossword.png`. The other 11 match the subjects of the same named PNGs in local `assets/images/originals/`. Video Mode uses an empty video placeholder. No third-party video is shown. |
 | Store badge | The SVG matched [Apple's file](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg) byte for byte. One badge per page links to the [listed app](https://apps.apple.com/us/app/gamedrawer-classic-games/id6765536382). See [Apple's marketing guidelines](https://developer.apple.com/app-store/marketing/guidelines/) and the credits on the Terms page. Apple retains its rights. |

@@ -8,7 +8,7 @@
 | See that equation in the app. Scroll on desktop or choose Puzzle on a phone. | [Puzzle](tour1440.jpg) | [Puzzle](tour375.jpg) |
 | Compare real FreeCell tables. Swipe or use the buttons. | [Moody](moody1440.jpg) | [Sweet](sweet375.jpg) |
 
-The opening now shows the same row as the controls. Its amber tile updates on each choice and returns to a question mark on reset.
+An original drawing of the open drawer brings the games together. The flying 7 and question mark lead into the playable row.
 
 The [Stack theme picker](https://stack.lauterstar.com/designkit.html) inspired the three screens. GameDrawer used to replace one image in place. The new selection brings a screen forward and changes the backdrop. The center screen opens at full size. The picker samples three of the app's 35 themes.
 

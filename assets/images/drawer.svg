@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 940" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle">
+  <title>Games flying out of a metal drawer</title>
+  <defs>
+    <linearGradient id="chrome" x2="1" y2=".16">
+      <stop stop-color="#606066"/><stop offset=".06" stop-color="#ebeae5"/><stop offset=".22" stop-color="#969597"/>
+      <stop offset=".48" stop-color="#e8e7e4"/><stop offset=".83" stop-color="#a6a5a3"/><stop offset="1" stop-color="#faf7ef"/>
+    </linearGradient>
+    <linearGradient id="front" x2=".2" y2="1">
+      <stop stop-color="#535661"/><stop offset=".07" stop-color="#32353d"/><stop offset=".7" stop-color="#1b1e25"/><stop offset="1" stop-color="#101218"/>
+    </linearGradient>
+    <linearGradient id="paper" x2=".4" y2="1">
+      <stop stop-color="white"/><stop offset=".75" stop-color="#fff9e9"/><stop offset="1" stop-color="#c5b8a9"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".2" y2="1">
+      <stop stop-color="#ffe585"/><stop offset="1" stop-color="#ffa22a"/>
+    </linearGradient>
+    <linearGradient id="ice" x2=".6" y2="1">
+      <stop stop-color="#c8f4ff"/><stop offset="1" stop-color="#69bcff"/>
+    </linearGradient>
+    <radialGradient id="burst">
+      <stop stop-color="#ffbd56" stop-opacity=".5"/><stop offset=".5" stop-color="#9b6938" stop-opacity=".18"/><stop offset="1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grain" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 1H5" stroke="#fff" stroke-opacity=".065"/>
+    </pattern>
+    <path id="star" d="M0-29Q3-3 23 0Q3 3 0 29Q-3 3-23 0Q-3-3 0-29"/>
+    <path id="heart" d="M0 42C-12 29-52 5-52-20A28 28 0 0 1 0-34A28 28 0 0 1 52-20C52 5 12 29 0 42Z" fill="#f03843"/>
+    <path id="spade" d="M0-60C18-37 53-17 53 8C53 37 19 47 5 23Q6 43 20 53H-20Q-6 43-5 23C-19 47-53 37-53 8C-53-17-18-37 0-60" fill="#14141b"/>
+    <g id="card">
+      <rect x="-99" y="-139" width="198" height="286" rx="16" fill="#807363" stroke="#101116" stroke-width="7"/>
+      <rect x="-99" y="-139" width="198" height="278" rx="16" fill="url(#paper)" stroke="white" stroke-width="2"/>
+      <rect x="-88" y="-128" width="176" height="256" rx="10" fill="none" stroke="#d9d0be" stroke-width="2"/>
+    </g>
+    <g id="segment">
+      <rect width="39" height="41" rx="9" fill="#006e51" stroke="#070f11" stroke-width="4"/>
+      <rect width="39" height="33" rx="8" fill="#4aef97"/>
+      <path d="M6 12Q6 5 13 5H29" fill="none" stroke="#bcffbb" stroke-width="4"/>
+    </g>
+    <g id="block">
+      <path d="M-85 0V21L6 55L85 20V0" fill="currentColor" stroke="#14131a" stroke-width="4"/>
+      <path d="M6 31V54L85 19V0" opacity=".35"/>
+      <path d="M-85 0L-6-35L85 0L6 35Z" fill="currentColor" stroke="#14131a" stroke-width="4"/>
+      <path d="M-80 0L6 32L80 0" stroke="#fff" stroke-opacity=".65" stroke-width="3" fill="none"/>
+    </g>
+    <g id="key">
+      <rect x="-44" y="-44" width="88" height="100" rx="13" fill="#726451" stroke="#121216" stroke-width="6"/>
+      <rect x="-44" y="-44" width="88" height="88" rx="13" fill="url(#paper)" stroke="#fff" stroke-width="2"/>
+    </g>
+    <g id="flag">
+      <path d="M-12 17H13M3 16V-16" stroke="#171924" stroke-width="5"/>
+      <path d="M6-22L-19-9L6 0Z" fill="#f3334d"/>
+    </g>
+  </defs>
+
+  <!-- The vanishing point sits inside the open drawer. -->
+  <ellipse cx="505" cy="465" rx="495" ry="456" fill="url(#burst)"/>
+  <path fill="#ffca62" d="M422 605L51 333L396 616L18 491L436 681L115 640L503 727L936 466L661 577L979 279L608 538L842 103L535 490L388 28L432 443L111 118Z"/>
+  <path fill="#060609" d="M433 579L25 299L409 614L14 476L441 675L76 621L503 723L956 443L645 585L981 262L601 523L858 59L536 460L379 12L437 439L108 95Z"/>
+  <g fill="#ffcb60">
+    <use xlink:href="#star" transform="translate(134 207) scale(1.2)"/>
+    <use xlink:href="#star" transform="translate(592 68) scale(.82)"/>
+    <use xlink:href="#star" transform="translate(906 375) scale(1.25)"/>
+    <use xlink:href="#star" transform="translate(103 586) scale(.7)"/>
+    <path d="M289 72l12-9 21 46-8 4zM76 453l-8-12 45 9 3 8zM918 545l34-16 5 14-40 10z"/>
+  </g>
+  <g fill="#fffaf0">
+    <use xlink:href="#star" transform="translate(370 158) scale(.6)"/>
+    <use xlink:href="#star" transform="translate(855 237) scale(.9)"/>
+    <use xlink:href="#star" transform="translate(181 526) scale(.52)"/>
+    <path d="M213 140l-9-10 7-8 10 9zM837 75l12-19 7 5-15 18zM920 430l8-10 10 9-8 10z"/>
+  </g>
+
+  <!-- Drawer back, rails and interior -->
+  <path d="M176 670L340 522L865 572L713 739Z" fill="#11131b" stroke="url(#chrome)" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M175 667L343 523L336 599L208 712Z" fill="url(#front)"/>
+  <path d="M714 735L864 571V720L712 890Z" fill="url(#front)" stroke="#686974" stroke-width="3"/>
+  <path d="M731 794L848 666M731 813L848 685" stroke="#08090d" stroke-width="12"/>
+  <path d="M731 792L848 664M731 811L848 683" stroke="#77797d" stroke-width="3"/>
+
+  <!-- Snake and its fruit -->
+  <g transform="translate(572 108) rotate(10)">
+    <use xlink:href="#segment" x="0" y="252"/><use xlink:href="#segment" x="0" y="210"/>
+    <use xlink:href="#segment" x="0" y="168"/><use xlink:href="#segment" x="42" y="168"/>
+    <use xlink:href="#segment" x="84" y="168"/><use xlink:href="#segment" x="126" y="168"/>
+    <use xlink:href="#segment" x="126" y="126"/><use xlink:href="#segment" x="126" y="84"/>
+    <use xlink:href="#segment" x="84" y="84"/><use xlink:href="#segment" x="42" y="84"/>
+    <use xlink:href="#segment" x="42" y="42"/><use xlink:href="#segment" x="42"/>
+    <use xlink:href="#segment" x="84"/>
+    <rect x="126" y="-7" width="63" height="55" rx="14" fill="#008962" stroke="#07120e" stroke-width="5"/>
+    <rect x="126" y="-9" width="63" height="48" rx="14" fill="#67ff9e"/>
+    <path d="M168-2v11m0 12v11" stroke="#0b1b18" stroke-width="9"/>
+    <path d="M189 16h20l8-7m-8 7 8 7" fill="none" stroke="#f34256" stroke-width="5"/>
+  </g>
+  <g transform="translate(846 149) rotate(15)">
+    <path d="M0-16Q-10-45-31-41Q-27-18 0-16" fill="#65f79b"/>
+    <path d="M0-12L9-37" stroke="#ffc264" stroke-width="6"/>
+    <path d="M0-19C-37-40-41 6-17 26Q-10 31 0 27C15 36 33 10 30-11Q25-33 0-19" fill="#ff3e4e"/>
+    <path d="M-20 5Q-24-9-13-13" stroke="#ffbda7" stroke-width="6" fill="none"/>
+  </g>
+
+  <!-- Math Crossword pieces -->
+  <g transform="translate(182 138) rotate(-21) scale(.79)" font-size="66" fill="#121421">
+    <use xlink:href="#key"/><text y="23">7</text>
+    <text x="88" y="25" fill="#ffca62">+</text>
+    <g transform="translate(171 18) rotate(35)">
+      <use xlink:href="#key"/><text y="23">?</text>
+    </g>
+  </g>
+  <!-- Sudoku box -->
+  <g transform="translate(453 273) rotate(-9)" font-size="56" fill="#121723">
+    <rect x="-124" y="-124" width="248" height="262" rx="22" stroke="#12131b" stroke-width="7" fill="#2871ad"/>
+    <rect x="-124" y="-124" width="248" height="248" rx="22" fill="url(#ice)" stroke="#d2f6ff" stroke-width="4"/>
+    <path d="M-41-122V123M41-122V123M-122-41H122M-122 41H122" stroke="#193958" stroke-width="4"/>
+    <rect x="-39" y="-39" width="78" height="78" fill="#175ddb"/>
+    <text x="-82" y="-61">5</text><text x="0" y="-61">3</text>
+    <text x="-82" y="20">6</text><text x="0" y="20" fill="white">2</text><text x="82" y="20">7</text>
+    <text x="0" y="101">9</text><text x="82" y="101">8</text>
+  </g>
+  <!-- Cards -->
+  <g transform="translate(273 380) rotate(-29)" font-size="41">
+    <use xlink:href="#card"/><text x="-65" y="-87" fill="#ef3246">A</text>
+    <use xlink:href="#heart" transform="translate(-65 -64) scale(.23)"/>
+    <use xlink:href="#heart" transform="scale(1.22)"/>
+  </g>
+  <g transform="translate(384 482) rotate(-10)" font-size="40">
+    <use xlink:href="#card"/><text x="-65" y="-87">A</text>
+    <use xlink:href="#spade" transform="translate(-65 -64) scale(.21)"/>
+    <use xlink:href="#spade" transform="scale(1.2)"/>
+  </g>
+  <!-- Minesweeper -->
+  <g transform="translate(730 442) rotate(22)" font-size="42">
+    <rect x="-119" y="-118" width="238" height="251" rx="18" fill="#66558c" stroke="#101116" stroke-width="7"/>
+    <rect x="-119" y="-118" width="238" height="236" rx="18" fill="#d7cbff" stroke="#f8efff" stroke-width="4"/>
+    <path d="M-58-58H58V58H-58ZM58-116H104Q116-116 116-103V0H58ZM-116 0H-58V116H-104Q-116 116-116 104Z" fill="#a18ee0"/>
+    <path d="M-58-117V117M0-117V117M58-117V117M-117-58H117M-117 0H117M-117 58H117" stroke="#41305c" stroke-width="3"/>
+    <text x="-88" y="-72" fill="#2347bd">1</text><text x="-29" y="-72" fill="#2347bd">1</text><text x="29" y="-72" fill="#006955">2</text>
+    <text x="-88" y="-13" fill="#006955">2</text><text x="-29" y="103" fill="#2347bd">1</text>
+    <use xlink:href="#flag" x="-29" y="-29"/><use xlink:href="#flag" x="87" y="-87"/><use xlink:href="#flag" x="-88" y="29"/>
+  </g>
+  <!-- Nonogram heart -->
+  <g transform="translate(843 574) rotate(17) scale(.78)">
+    <rect x="-96" y="-96" width="192" height="198" rx="12" fill="#18141d" stroke="#ff8a9e" stroke-width="5"/>
+    <path d="M-54-90H-18V-54H18V-90H54V-54H90V18H54V54H18V90H-18V54H-54V18H-90V-54H-54Z" fill="#ff5576"/>
+    <path d="M-54-90V90M-18-90V90M18-90V90M54-90V90M-90-54H90M-90-18H90M-90 18H90M-90 54H90" stroke="#291725" stroke-width="4"/>
+  </g>
+  <!-- Merge -->
+  <g transform="translate(547 465) rotate(11)">
+    <rect x="-99" y="-99" width="198" height="217" rx="30" fill="#ba510f" stroke="#161216" stroke-width="7"/>
+    <rect x="-99" y="-99" width="198" height="198" rx="30" fill="url(#gold)" stroke="#fff1a7" stroke-width="4"/>
+    <text y="35" font-size="102" letter-spacing="-6" fill="#35180b">64</text>
+  </g>
+  <g transform="translate(256 635) rotate(-7)">
+    <use xlink:href="#block" color="#9262ff"/>
+    <use xlink:href="#block" x="-9" y="-29" color="#4696ff"/>
+    <use xlink:href="#block" x="3" y="-58" color="#49e4db"/>
+    <use xlink:href="#block" x="-13" y="-87" color="#97e854"/>
+    <use xlink:href="#block" x="7" y="-116" color="#ffce44"/>
+    <use xlink:href="#block" transform="translate(-44 -169) rotate(-9)" color="#ff6640"/>
+  </g>
+  <!-- Five Letter -->
+  <g transform="translate(332 634) rotate(-4)" font-size="57" fill="#131421">
+    <g transform="rotate(-8)"><use xlink:href="#key"/><text y="20">G</text></g>
+    <g transform="translate(101 -15) rotate(6)"><use xlink:href="#key"/><text y="20">A</text></g>
+    <g transform="translate(203 -4) rotate(-6)"><use xlink:href="#key"/><text y="20">M</text></g>
+    <g transform="translate(305 4) rotate(3)"><use xlink:href="#key"/><text y="20">E</text></g>
+    <g transform="translate(409 14) rotate(12)"><use xlink:href="#key"/><text y="20">S</text></g>
+  </g>
+  <!-- Folded steel front, inset pull and screw heads -->
+  <g transform="matrix(1 .097 0 1 172 665)">
+    <rect width="548" height="164" rx="16" fill="url(#chrome)"/>
+    <rect x="4" y="6" width="540" height="155" rx="13" fill="url(#front)"/>
+    <rect x="4" y="6" width="540" height="155" rx="13" fill="url(#grain)"/>
+    <path d="M20 147H528" stroke="#757985" stroke-width="2"/>
+    <rect x="137" y="40" width="274" height="89" rx="14" stroke="#626470" stroke-width="3"/>
+    <rect x="149" y="43" width="250" height="64" rx="9" fill="url(#chrome)"/>
+    <rect x="166" y="55" width="216" height="39" rx="5" fill="#0a0b0f"/>
+    <rect x="177" y="61" width="194" height="24" rx="4" fill="#27272e"/>
+    <path d="M152 99H396L394 113H155Z" fill="#696b72"/>
+    <path d="M155 104H394" stroke="white" stroke-width="3"/>
+    <circle cx="56" cy="81" r="9" fill="url(#chrome)"/><circle cx="492" cy="81" r="9" fill="url(#chrome)"/>
+    <path d="M52 85L60 77M488 77L496 85" stroke="#292b31" stroke-width="3"/>
+  </g>
+</svg>

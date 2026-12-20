@@ -42,12 +42,6 @@
   --space-section: 112px;
   --radius: 16px;
   --radius-phone: 32px;
-  --tile-ink: #171717;
-  --tile-face: linear-gradient(145deg, #fffefa, #e4ddcf);
-  --tile-edge: #9e978b;
-  --tile-gold: linear-gradient(145deg, #ffe2a2, var(--signal) 60%, #f6ac34);
-  --tile-brass: #ad6816;
-  --tile-halo: rgb(255 202 98 / 24%);
   --header-height: 64px;
   --max-width: 1160px;
   --font: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
@@ -128,7 +122,7 @@ h3 { font-size: 1.45rem; letter-spacing: -.02em; }
   box-shadow: 0 0 0 100vmax var(--bg);
   clip-path: inset(0 -100vmax);
 }
-/* Math Crossword opening */
+/* Game drawer opening */
 .home {
   --bg: var(--panel);
   --surface: var(--panel-raised);
@@ -154,71 +148,28 @@ h3 { font-size: 1.45rem; letter-spacing: -.02em; }
   margin-bottom: var(--space-l);
 }
 .ride {
-  isolation: isolate;
-  position: relative;
-  display: flex;
-  align-items: end;
-  justify-content: space-between;
-  gap: var(--space-xl);
+  display: grid;
+  grid-template-columns: 40% 60%;
+  grid-template-rows: auto auto;
+  align-content: center;
+  row-gap: var(--space-xl);
   min-height: calc(100svh - var(--header-height));
-  padding: var(--space-xxl) 0;
+  padding-block: var(--space-xl);
 }
-/* Original game board. Size the pieces together in board-relative units. */
-.crossword-art {
-  position: absolute;
-  z-index: -1;
+.drawer-art {
+  grid-area: 1 / 2 / 3;
+  width: min(118%, 100% + 48px + max(0px, 100vw - var(--max-width)));
+  max-width: none;
+  align-self: center;
+  justify-self: center;
   pointer-events: none;
-  right: max(-170px, 50% - 50vw);
-  top: 0;
-  width: min(73vw, 1060px);
-  height: min(68%, 100% - 260px);
-  display: grid;
-  place-items: center;
-  background: radial-gradient(ellipse, var(--panel-line), transparent 70%);
-  mask-image: linear-gradient(transparent, black 20% 74%, transparent);
-  container-type: size;
 }
-.tile-board {
-  font-size: min(14cqw, 21cqh);
-  display: grid;
-  grid-template-columns: 1em .66em 1em .66em 1em;
-  grid-template-rows: 1em .55em 1em .55em 1em;
-  align-items: center;
-  justify-items: center;
-  transform: rotate(-14deg) skewX(7deg) scaleY(.88);
-  font-weight: 750;
-  line-height: 1;
-  color: var(--panel-muted);
-}
-.tile-board span { grid-row: 3; font-size: .48em; }
-.tile-board .tile, .cross-top, .cross-bottom {
-  display: grid;
-  place-items: center;
-  width: 2.083em;
-  aspect-ratio: 1;
-  letter-spacing: -.055em;
-  border-radius: .46em;
-  box-shadow: inset 0 .03em .05em var(--panel-text), 0 .06em var(--tile-edge),
-              -.04em .18em var(--tile-edge), -.18em .43em .32em var(--panel);
-  color: var(--tile-ink);
-  background: var(--tile-face);
-}
-.tile-board .missing {
-  --tile-edge: var(--tile-brass);
-  background: var(--tile-gold);
-  transform: translate(.05em,-.24em) rotate(7deg);
-  box-shadow: inset 0 .03em .06em var(--panel-text), -.05em .2em var(--tile-edge),
-              -.2em .54em .35em var(--panel), 0 0 1.4em var(--tile-halo);
-}
-.tile-board .cross-top { grid-area: 1 / 5; }
-.tile-board .cross-minus { grid-area: 2 / 5; }
-.tile-board .cross-equals { grid-area: 4 / 5; }
-.tile-board .cross-bottom { grid-area: 5 / 5; }
-.cross-top, .cross-bottom { opacity: .4; }
+.pitch { align-self: end; z-index: 1; }
+.ride .sample { align-self: start; z-index: 1; }
 .pitch .label { text-transform: none; }
 .store-text { font-weight: 650; }
 .home .store-text { color: var(--signal); }
-.pitch h1 { font-size: clamp(4rem, 10vw, 10rem); line-height: .88; }
+.pitch h1 { font-size: clamp(3.5rem, 7.5vw, 6.5rem); line-height: .88; white-space: nowrap; }
 .pitch h1 span, .closing h2 span { color: var(--signal); }
 .pitch .lead { max-width: 26rem; font-size: clamp(1rem, 1.55vw, 1.3rem); }
 .pitch .actions { margin: 0; }
@@ -313,15 +264,16 @@ h3 { font-size: 1.45rem; letter-spacing: -.02em; }
 }
 
 @media (max-width: 800px) {
-  .ride { flex-direction: column; align-items: start; justify-content: end; padding: 30svh 0 var(--space-l); gap: var(--space-l); }
+  .ride { display: flex; flex-direction: column; align-items: center; padding: 0 0 var(--space-l); gap: var(--space-l); }
+  .drawer-art { width: min(100vw, 48svh, 500px); margin-block: calc(-1 * var(--space-s)); }
+  .pitch { align-self: center; text-align: center; }
+  .pitch h1 br { display: none; }
+  .pitch .actions { justify-content: center; gap: var(--space-m); }
+  .ride .sample { align-self: center; }
 
-  .crossword-art { width: 100vw; height: min(34%, 32svh); }
-  .pitch .lead { text-wrap: pretty; }
-
-  .pitch h1 { font-size: clamp(3.5rem, 17vw, 6rem); }
+  .pitch .lead { text-wrap: balance; }
+  .pitch h1 { font-size: min(12vw, 5rem); }
   .pitch h1, .pitch .label, .pitch .lead { margin-bottom: var(--space-m); }
-
-  .pitch .actions { gap: var(--space-m); }
   .sample { padding: var(--space-m); }
   .equation { margin: var(--space-s) 0; font-size: 1.6rem; }
   #games.interactive { padding-block: var(--space-l); }
