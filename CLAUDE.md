@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Guidance for Claude Code working in the GameDrawer marketing site repo. Conventions mirrored in [`AGENTS.md`](AGENTS.md).
+Rules for any coding agent working in the GameDrawer marketing site repo. `AGENTS.md` is a symlink to this file, so edit only this one.
 
 ## Project Overview
 
